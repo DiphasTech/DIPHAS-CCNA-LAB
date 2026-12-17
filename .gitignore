@@ -1,5 +1,5 @@
 # Original and extracted question material
-data/
+/data/
 *.pdf
 
 # Local backups
