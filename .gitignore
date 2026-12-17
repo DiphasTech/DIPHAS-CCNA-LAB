@@ -1,0 +1,25 @@
+# Original and extracted question material
+data/
+*.pdf
+
+# Local backups
+backups/
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+*.local
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+{
+  "name": "DIPHAS CCNA LAB",
+  "short_name": "DIPHAS CCNA",
+  "description": "LEARN. PRACTISE. VERIFY. EXCEL. — offline CCNA 200-301 learning and examination platform.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "orientation": "any",
+  "icons": [
+    { "src": "assets/icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

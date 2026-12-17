@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="DIPHAS CCNA LAB — offline CCNA learning, practice, verification and examination platform.">
+  <title>DIPHAS CCNA LAB</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/app-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">DL</div>
+        <div class="brand-copy">
+          <strong>DIPHAS CCNA LAB</strong>
+          <span>LEARN. PRACTISE. VERIFY. EXCEL.</span>
+        </div>
+        <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close navigation">×</button>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a class="nav-item active" href="#dashboard" data-page="dashboard"><span class="nav-icon">◈</span><span>Dashboard</span></a>
+        <a class="nav-item" href="#roadmap" data-page="roadmap"><span class="nav-icon">⛰</span><span>Learning Roadmap</span></a>
+        <a class="nav-item" href="#domains" data-page="domains"><span class="nav-icon">▦</span><span>Domains</span></a>
+        <a class="nav-item" href="#practice" data-page="practice"><span class="nav-icon">⌁</span><span>Practice</span></a>
+        <a class="nav-item" href="#examinations" data-page="examinations"><span class="nav-icon">◷</span><span>Examinations</span></a>
+        <a class="nav-item" href="#difficulty" data-page="difficulty"><span class="nav-icon">⌃</span><span>Difficulty Levels</span></a>
+        <a class="nav-item" href="#revision" data-page="revision"><span class="nav-icon">↺</span><span>Revision Centre</span></a>
+        <a class="nav-item" href="#mistakes" data-page="mistakes"><span class="nav-icon">⚑</span><span>Mistake Notebook</span></a>
+        <a class="nav-item" href="#bookmarks" data-page="bookmarks"><span class="nav-icon">☆</span><span>Bookmarks</span></a>
+        <a class="nav-item" href="#achievements" data-page="achievements"><span class="nav-icon">✦</span><span>Achievements</span></a>
+        <a class="nav-item" href="#analytics" data-page="analytics"><span class="nav-icon">▤</span><span>Performance Analytics</span></a>
+        <a class="nav-item" href="#library" data-page="library"><span class="nav-icon">▣</span><span>Question Library</span></a>
+        <a class="nav-item" href="#exports" data-page="exports"><span class="nav-icon">⇩</span><span>Export Centre</span></a>
+        <a class="nav-item" href="#profiles" data-page="profiles"><span class="nav-icon">◉</span><span>Profiles</span></a>
+        <a class="nav-item" href="#settings" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="offline-pill" id="offlinePill">OFFLINE READY</div>
+        <div class="footer-owner">KUCHANA DIPHAS</div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+        <div class="topbar-title">
+          <span class="eyebrow" id="sectionEyebrow">DIPHAS CCNA LAB</span>
+          <h1 id="sectionTitle">Dashboard</h1>
+        </div>
+        <div class="topbar-actions">
+          <label class="profile-select-label" for="profileSelect">Profile</label>
+          <select id="profileSelect" class="select" aria-label="Active local profile"></select>
+          <button class="icon-btn theme-btn" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle light/dark theme">☾</button>
+        </div>
+      </header>
+
+      <main class="content" id="content" tabindex="-1">
+        <section class="page" id="page-dashboard" data-page="dashboard">
+          <div class="hero card">
+            <div class="hero-copy">
+              <span class="eyebrow">KUCHANA DIPHAS</span>
+              <h2>Learn. Practise. Verify. Excel.</h2>
+              <p>A fully offline CCNA 200-301 v1.1 laboratory. Progress here reflects only recorded local activity — no invented data.</p>
+            </div>
+            <div class="hero-stats" id="heroStats">
+              <div class="hero-stat"><span class="k">Questions</span><strong id="heroQuestions">—</strong></div>
+              <div class="hero-stat"><span class="k">Attempted</span><strong id="heroAttempted">—</strong></div>
+              <div class="hero-stat"><span class="k">Accuracy</span><strong id="heroAccuracy">—</strong></div>
+              <div class="hero-stat"><span class="k">Streak</span><strong id="heroStreak">—</strong></div>
+            </div>
+          </div>
+
+          <div class="section-head">
+            <h3>Overview</h3>
+            <span class="muted" id="dataQualitySummary">Data quality loading…</span>
+          </div>
+          <div class="cards-grid" id="overviewCards"></div>
+
+          <div class="dashboard-grid">
+            <div class="card">
+              <div class="card-head"><h3>Official CCNA Domains</h3><span class="muted">Available questions / local accuracy</span></div>
+              <div id="domainPerformance" class="progress-list"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Examination Statistics</h3><span class="muted">Local records only</span></div>
+              <div id="examStats" class="stat-list"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Difficulty Performance</h3><span class="muted">Estimated educational levels</span></div>
+              <div id="difficultyPerformance" class="progress-list"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Learning Phases</h3><span class="muted">12-phase roadmap</span></div>
+              <div id="phasePerformance" class="progress-list"></div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid two-col">
+            <div class="card">
+              <div class="card-head"><h3>Intelligent Recommendations</h3><span class="muted">From actual local performance</span></div>
+              <div id="recommendations" class="recommendations"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Study Activity</h3><span class="muted">Daily / weekly / streak</span></div>
+              <div id="studyActivity" class="stat-list"></div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid two-col top-gap" id="stageEOverview">
+            <div class="card">
+              <div class="card-head"><h3>Level & Daily Goal</h3><span class="muted">Africa/Kampala day</span></div>
+              <div id="dashboardLevelGoal" class="stat-list"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Recent Achievements</h3><span class="muted">earned locally</span></div>
+              <div id="dashboardAchievements" class="badge-list"></div>
+            </div>
+          </div>
+          <div class="card top-gap">
+            <div class="card-head"><h3>Recommended Next Learning Activity</h3><span class="muted">from revision intelligence</span></div>
+            <div id="dashboardNextActivity" class="recommendations"></div>
+          </div>
+        </section>
+
+        <section class="page hidden" id="page-roadmap" data-page="roadmap">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · LEARNING EXPERIENCE</span>
+            <h2>12-Phase Learning Roadmap</h2>
+            <p>Structured progression through CCNA 200-301 v1.1 topics. Phase matching is derived from preserved question wording; phase progress uses only locally recorded attempts.</p>
+          </div>
+          <div class="browse-grid" id="roadmapGrid"></div>
+        </section>
+
+        <section class="page hidden" id="page-domains" data-page="domains">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · OFFICIAL DOMAINS</span>
+            <h2>Six Official CCNA Domains</h2>
+            <p>Domain weights are the official CCNA 200-301 v1.1 examination weights. Question counts come from the refined working dataset.</p>
+          </div>
+          <div class="browse-grid" id="domainGrid"></div>
+        </section>
+
+        <section class="page hidden" id="page-practice" data-page="practice">
+          <div id="practiceSetup"></div>
+          <div id="sessionHost" class="top-gap"></div>
+        </section>
+
+        <section class="page hidden" id="page-examinations" data-page="examinations">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE D · EXAMINATION ENGINE</span>
+            <h2>Examinations</h2>
+            <p>Configure realistic CCNA examinations, pause/resume, recover unfinished exams, and submit manually. Timers never auto-submit at 00:00.</p>
+          </div>
+          <div id="examRecoveryHost" class="top-gap"></div>
+          <div id="examSetupHost" class="top-gap"></div>
+          <div id="examActiveHost" class="top-gap"></div>
+          <div id="examResultHost" class="top-gap"></div>
+          <div id="examHistoryHost" class="top-gap"></div>
+        </section>
+
+        <section class="page hidden" id="page-difficulty" data-page="difficulty">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · DIFFICULTY</span>
+            <h2>Difficulty-Level Browsing</h2>
+            <p>Difficulty values are estimated educational levels retained from Stage A refinement, not official Cisco ratings.</p>
+          </div>
+          <div class="browse-grid" id="difficultyGrid"></div>
+        </section>
+
+        <section class="page hidden" id="page-revision" data-page="revision">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · REVISION CENTRE</span>
+            <h2>Revision Centre</h2>
+            <div class="pill-row" id="revisionSummary"></div>
+          </div>
+          <div id="revisionSections" class="revision-stack"></div>
+        </section>
+
+        <section class="page hidden" id="page-mistakes" data-page="mistakes">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · MISTAKE NOTEBOOK</span>
+            <h2>Mistake Notebook</h2>
+            <p>Definitive mistakes, source-key mismatches and ungradable attempts are kept separate. Unverified questions are never presented as definitively wrong.</p>
+          </div>
+          <div id="mistakeGroups" class="revision-stack"></div>
+        </section>
+
+        <section class="page hidden" id="page-bookmarks" data-page="bookmarks">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · BOOKMARKS</span>
+            <h2>Bookmarks</h2>
+            <p class="muted" id="bookmarkSummary"></p>
+          </div>
+          <div id="bookmarkList" class="question-list"></div>
+        </section>
+
+        <section class="page hidden" id="page-achievements" data-page="achievements">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE E · GAMIFICATION</span>
+            <h2>Achievements, XP & Goals</h2>
+            <p>XP, levels, streaks and achievements are computed from real local learning activity for the active profile only.</p>
+          </div>
+          <div id="achievementsHost" class="top-gap"></div>
+        </section>
+
+        <section class="page hidden" id="page-analytics" data-page="analytics">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE E · LEARNING INTELLIGENCE</span>
+            <h2>Performance Analytics</h2>
+            <p>Insights are based on recorded local attempts and sessions. Ungradable/unverified questions are never treated as incorrect.</p>
+          </div>
+          <div id="analyticsHost" class="top-gap"></div>
+        </section>
+
+        <section class="page hidden" id="page-library" data-page="library">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE C · QUESTION LIBRARY</span>
+            <h2>Question Library</h2>
+            <p>Search and filter all 1,795 preserved records. Original and supplementary sources remain separate, and every status is shown explicitly.</p>
+          </div>
+          <div class="card">
+            <form class="filter-form" id="libFilterForm"></form>
+          </div>
+          <div class="section-head top-gap">
+            <h3>Results</h3>
+            <span class="muted" id="librarySummary">Loading…</span>
+          </div>
+          <div id="libraryList" class="question-list"></div>
+          <button type="button" class="btn top-gap" id="libraryMore">Load more</button>
+        </section>
+
+        <section class="page hidden" id="page-exports" data-page="exports">
+          <div class="page-intro card">
+            <span class="eyebrow">STAGE F · EXPORT CENTRE</span>
+            <h2>Export Centre</h2>
+            <p>Generate local PDF/printable reports, CSV, and JSON exports from real stored profile data. No remote services, no invented performance results.</p>
+            <div class="pill-row top-gap" id="exportCenterMeta"></div>
+            <p class="muted tiny top-gap" id="exportCenterNote">Exports use real local records only.</p>
+          </div>
+          <div class="dashboard-grid two-col">
+            <div class="card">
+              <div class="card-head"><h3>Learning Progress Report</h3><span class="muted">Dashboard/progress data</span></div>
+              <p class="muted">Exports real totals, domain/difficulty performance, XP/level/streak, goals, achievements and recommendations for the active profile.</p>
+              <div class="form-row top-gap">
+                <button class="btn" id="exportProgressJsonBtn" type="button">JSON</button>
+                <button class="btn" id="exportProgressCsvBtn" type="button">CSV</button>
+                <button class="btn primary" id="exportProgressPrintBtn" type="button">Print / Save PDF</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Examination Report</h3><span class="muted">Per exam + history</span></div>
+              <p class="muted">Exports real exam results including timing, score breakdown, unanswered/ungradable counts, and per-question outcomes.</p>
+              <label class="field-label" for="exportExamSelect">Exam record</label>
+              <select id="exportExamSelect" class="select"></select>
+              <div class="form-row top-gap">
+                <button class="btn" id="exportExamJsonBtn" type="button">JSON</button>
+                <button class="btn" id="exportExamCsvBtn" type="button">CSV</button>
+                <button class="btn primary" id="exportExamPrintBtn" type="button">Print / Save PDF</button>
+                <button class="btn" id="exportExamHistoryCsvBtn" type="button">History CSV</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Revision / Mistakes Report</h3><span class="muted">Review queues</span></div>
+              <p class="muted">Exports definitive mistakes, source-key mismatches (non-definitive), ungradable attempts, flagged/bookmarked items, notes and recommendations.</p>
+              <div class="form-row top-gap">
+                <button class="btn" id="exportRevisionJsonBtn" type="button">JSON</button>
+                <button class="btn" id="exportRevisionCsvBtn" type="button">CSV</button>
+                <button class="btn primary" id="exportRevisionPrintBtn" type="button">Print / Save PDF</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Backup Snapshot</h3><span class="muted">Profile data safety</span></div>
+              <p class="muted">Full profile backup (JSON) includes attempts, exams, bookmarks, notes, achievements, XP, goals, streaks and revision history. Use Profiles to restore safely.</p>
+              <div class="form-row top-gap">
+                <button class="btn" id="exportBackupFromCenterBtn" type="button">Export full backup JSON</button>
+                <a class="btn secondary" href="#profiles">Open Profiles / Restore</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page hidden" id="page-profiles" data-page="profiles">
+          <div class="card">
+            <div class="card-head"><h2>Local Profiles</h2><span class="muted">Independent local data</span></div>
+            <p class="muted">Each profile has independent history, dashboard, bookmarks, revision collections, notes, preferences and streaks. No online accounts are used.</p>
+            <div class="form-row">
+              <input id="newProfileName" class="input" type="text" placeholder="New profile name" maxlength="60" aria-label="New profile name">
+              <button class="btn primary" id="createProfileBtn">Create Profile</button>
+              <button class="btn" id="renameProfileBtn">Rename Active</button>
+              <button class="btn danger" id="deleteProfileBtn">Delete Active</button>
+            </div>
+            <div id="profileList" class="profile-list"></div>
+            <div class="form-row top-gap">
+              <button class="btn" id="exportBackupBtn">Export Local Backup</button>
+              <label class="btn secondary" for="importBackupInput">Import Backup</label>
+              <input id="importBackupInput" class="hidden-input" type="file" accept="application/json,.json">
+            </div>
+            <div id="backupStatus" class="backup-status" aria-live="polite">No backup action yet.</div>
+            <p class="muted tiny top-gap">Backups are validated before restore. Restoring creates a new local profile and never overwrites existing profiles. Existing profile data remains unchanged if import fails.</p>
+          </div>
+        </section>
+
+        <section class="page hidden" id="page-settings" data-page="settings">
+          <div class="card">
+            <div class="card-head"><h2>Settings</h2><span class="muted">Saved locally</span></div>
+            <div class="settings-list">
+              <label class="setting-row">
+                <span><strong>Theme</strong><small>Immediate, persistent light/dark theme</small></span>
+                <select id="settingsTheme" class="select"><option value="dark">Dark</option><option value="light">Light</option></select>
+              </label>
+              <label class="setting-row">
+                <span><strong>Mastery criteria</strong><small>Correct attempts required before mastery (configurable)</small></span>
+                <input id="settingsMastery" class="input short" type="number" min="2" max="10" value="3">
+              </label>
+              <label class="setting-row">
+                <span><strong>Answer order</strong><small>Original order or shuffled display; source letters stay attached</small></span>
+                <select id="settingsAnswerOrder" class="select"><option value="original">Original</option><option value="shuffle">Shuffle</option></select>
+              </label>
+              <label class="setting-row">
+                <span><strong>Offline status</strong><small>Service worker, application shell and exhibit cache</small></span>
+                <span class="offline-pill" id="settingsOffline">Checking…</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="card top-gap" id="goalSettingsCard">
+            <div class="card-head"><h3>Daily & Weekly Goals</h3><span class="muted">Profile-specific · Africa/Kampala day boundaries</span></div>
+            <p class="muted tiny">Goals are personal targets only. They never create record data; XP is awarded only when real attempts, sessions or exams meet the target.</p>
+            <div class="settings-list top-gap">
+              <label class="setting-row">
+                <span><strong>Daily questions</strong><small>Recorded attempts per Kampala day</small></span>
+                <input id="settingsDailyQuestions" class="input short" type="number" min="1" max="500" value="10">
+              </label>
+              <label class="setting-row">
+                <span><strong>Daily study minutes</strong><small>Recorded attempt/session/exam time per day</small></span>
+                <input id="settingsDailyMinutes" class="input short" type="number" min="1" max="1440" value="15">
+              </label>
+              <label class="setting-row">
+                <span><strong>Weekly questions</strong><small>Recorded attempts per Monday–Sunday week</small></span>
+                <input id="settingsWeeklyQuestions" class="input short" type="number" min="1" max="5000" value="50">
+              </label>
+              <label class="setting-row">
+                <span><strong>Weekly study minutes</strong><small>Recorded study time per week</small></span>
+                <input id="settingsWeeklyMinutes" class="input short" type="number" min="1" max="10080" value="90">
+              </label>
+              <label class="setting-row">
+                <span><strong>Weekly sessions</strong><small>Completed practice/study sessions per week</small></span>
+                <input id="settingsWeeklySessions" class="input short" type="number" min="1" max="100" value="3">
+              </label>
+            </div>
+            <div class="form-row top-gap">
+              <button type="button" class="btn primary" id="settingsGoalsSave">Save goals</button>
+              <span class="muted tiny" id="settingsGoalsFeedback"></span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="print-footer">KUCHANA DIPHAS · DIPHAS CCNA LAB</div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
