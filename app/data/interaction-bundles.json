@@ -1,0 +1,130 @@
+{
+  "method": "Manual transcription from OCR-enhanced source answer exhibits. These bundles are derived learning aids only, are not original question fields, and are never used for definitive scoring while the source question is UNVERIFIED or INCOMPLETE.",
+  "generated": "2026-12-15",
+  "bundles": {
+    "DUMP-Q0015": {
+      "type": "drag-drop",
+      "title": "Configuration-management technologies",
+      "sourceEvidence": ["img-025.png", "img-026.jpg"],
+      "derivedStatus": "OCR_DERIVED_UNVERIFIED",
+      "note": "Item wording normalized from OCR of the source question/answer exhibit. Confirm exact wording from the exhibit.",
+      "items": [
+        { "id": "q15-i1", "label": "uses SSH for remote device communication" },
+        { "id": "q15-i2", "label": "uses YAML for fundamental configuration elements" },
+        { "id": "q15-i3", "label": "uses TCP port 10002 for configuration push jobs" },
+        { "id": "q15-i4", "label": "uses Ruby for fundamental configuration elements" },
+        { "id": "q15-i5", "label": "fundamental configuration elements are stored in a manifest" },
+        { "id": "q15-i6", "label": "uses TCP 8140 for communication" }
+      ],
+      "targets": [
+        { "id": "Ansible", "label": "Ansible", "items": ["q15-i1", "q15-i2"] },
+        { "id": "Chef", "label": "Chef", "items": ["q15-i3", "q15-i4"] },
+        { "id": "Puppet", "label": "Puppet", "items": ["q15-i5", "q15-i6"] }
+      ]
+    },
+    "DUMP-Q0016": {
+      "type": "drag-drop",
+      "title": "File-transfer protocols",
+      "sourceEvidence": ["img-030.jpg", "img-031.jpg"],
+      "derivedStatus": "OCR_DERIVED_UNVERIFIED",
+      "note": "Item wording normalized from OCR of the source answer exhibit.",
+      "items": [
+        { "id": "q16-i1", "label": "uses ports 20 and 21" },
+        { "id": "q16-i2", "label": "provides reliability when loading an IOS image upon boot up" },
+        { "id": "q16-i3", "label": "does not require user authentication" },
+        { "id": "q16-i4", "label": "uses port 69" }
+      ],
+      "targets": [
+        { "id": "FTP", "label": "FTP", "items": ["q16-i1", "q16-i2"] },
+        { "id": "TFTP", "label": "TFTP", "items": ["q16-i3", "q16-i4"] }
+      ]
+    },
+    "DUMP-Q0019": {
+      "type": "drag-drop",
+      "title": "Network component functions",
+      "sourceEvidence": ["img-046.jpg", "img-047.jpg"],
+      "derivedStatus": "OCR_DERIVED_UNVERIFIED",
+      "note": "Item wording normalized from OCR of the source answer exhibit.",
+      "items": [
+        { "id": "q19-i1", "label": "holds the TCP/IP settings to be distributed to the clients" },
+        { "id": "q19-i2", "label": "assigns a default gateway to a client" },
+        { "id": "q19-i3", "label": "assigns IP addresses to enabled clients" },
+        { "id": "q19-i4", "label": "resolves web URLs to IP addresses" },
+        { "id": "q19-i5", "label": "stores a list of IP addresses mapped to names" }
+      ],
+      "targets": [
+        { "id": "DHCP", "label": "DHCP Server", "items": ["q19-i1", "q19-i2", "q19-i3"] },
+        { "id": "DNS", "label": "DNS Server", "items": ["q19-i4", "q19-i5"] }
+      ]
+    },
+    "DUMP-Q0020": {
+      "type": "drag-drop",
+      "title": "AAA functions",
+      "sourceEvidence": ["img-051.jpg", "img-052.jpg"],
+      "derivedStatus": "OCR_DERIVED_UNVERIFIED",
+      "note": "Item wording normalized from OCR of the source answer exhibit.",
+      "items": [
+        { "id": "q20-i1", "label": "identifies the user" },
+        { "id": "q20-i2", "label": "verifies the password associated with a user" },
+        { "id": "q20-i3", "label": "restricts the services that are available to a user" },
+        { "id": "q20-i4", "label": "controls the actions that a user can perform" },
+        { "id": "q20-i5", "label": "records user activities" },
+        { "id": "q20-i6", "label": "provides analytical information for the network administrator" }
+      ],
+      "targets": [
+        { "id": "Authentication", "label": "Authentication", "items": ["q20-i1", "q20-i2"] },
+        { "id": "Authorization", "label": "Authorization", "items": ["q20-i3", "q20-i4"] },
+        { "id": "Accounting", "label": "Accounting", "items": ["q20-i5", "q20-i6"] }
+      ]
+    },
+    "DUMP-Q0470": {
+      "type": "ordering",
+      "title": "Enable secret configuration sequence",
+      "sourceEvidence": ["img-874.png", "img-875.png"],
+      "derivedStatus": "OCR_DERIVED_UNVERIFIED",
+      "note": "Sequence transcribed from OCR of the source answer exhibit. The exact secret text must be confirmed visually from the exhibit.",
+      "items": [
+        { "id": "q470-s1", "label": "configure terminal" },
+        { "id": "q470-s2", "label": "enable secret (secret shown in source exhibit)" },
+        { "id": "q470-s3", "label": "line vty 0 4" },
+        { "id": "q470-s4", "label": "service password-encryption" }
+      ],
+      "correctOrder": ["q470-s1", "q470-s2", "q470-s3", "q470-s4"]
+    },
+    "DUMP-Q0560": {
+      "type": "matching",
+      "title": "Source answer-key classification",
+      "sourceEvidence": ["question options", "original answer key AD"],
+      "derivedStatus": "ANSWER_KEY_DERIVED_UNVERIFIED",
+      "note": "Mechanical matching exercise built from the source answer key only. It is not a replacement for the original question and is not used for definitive scoring.",
+      "items": [
+        { "id": "q560-a", "label": "A. Add or remove an 802.1Q trunking header." },
+        { "id": "q560-b", "label": "B. Make a configuration change from an incoming NETCONF RPC." },
+        { "id": "q560-c", "label": "C. Run routing protocols." },
+        { "id": "q560-d", "label": "D. Match the destination MAC address to the MAC address table." },
+        { "id": "q560-e", "label": "E. Reply to an incoming ICMP echo request." }
+      ],
+      "targets": [
+        { "id": "selected", "label": "Selected in source answer key (A, D)", "items": ["q560-a", "q560-d"] },
+        { "id": "not-selected", "label": "Not selected in source answer key", "items": ["q560-b", "q560-c", "q560-e"] }
+      ]
+    },
+    "DUMP-Q0955": {
+      "type": "matching",
+      "title": "Source answer-key classification",
+      "sourceEvidence": ["question options", "original answer key B"],
+      "derivedStatus": "ANSWER_KEY_DERIVED_UNVERIFIED",
+      "note": "Mechanical matching exercise built from the source answer key only. It is not a replacement for the original question and is not used for definitive scoring.",
+      "items": [
+        { "id": "q955-a", "label": "A. The APs must be connected to the switch with multiple links in LAG mode" },
+        { "id": "q955-b", "label": "B. The switch port mode must be set to trunk" },
+        { "id": "q955-c", "label": "C. The native VLAN must match the management VLAN of the AP" },
+        { "id": "q955-d", "label": "D. IEEE 802.10 trunking must be disabled on the switch port." }
+      ],
+      "targets": [
+        { "id": "selected", "label": "Selected in source answer key (B)", "items": ["q955-b"] },
+        { "id": "not-selected", "label": "Not selected in source answer key", "items": ["q955-a", "q955-c", "q955-d"] }
+      ]
+    }
+  }
+}
